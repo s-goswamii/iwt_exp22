@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Official webpage for TechFest 2026 at ABC College.">
     <title>ABC College - TechFest 2026</title>
     <style>
         body {
@@ -29,15 +30,37 @@
             padding: 20px;
             background-color: white;
         }
+        nav a:hover,
+        nav a:focus {
+            text-decoration: underline;
+            outline: 2px solid yellow;
+            outline-offset: 2px;
+        }
+        a:focus {
+            outline: 2px solid navy;
+            outline-offset: 2px;
+        }
+        @media (max-width: 600px) {
+            nav a {
+                display: block;
+                margin: 8px 0;
+            }
+            main {
+                margin: 15px;
+                padding: 15px;
+            }
+        }
     </style>
 </head>
 <body>
 
-    <header>
+   <header>
         <h1>TechFest 2026</h1>
-        <nav>
+        <p>December 18–19, 2026 • Main Campus Auditorium</p>
+        <nav aria-label="Main navigation">
             <a href="#about">About</a>
             <a href="#events">Events</a>
+            <a href="#schedule">Schedule</a>
             <a href="#contact">Contact</a>
         </nav>
     </header>
@@ -52,7 +75,10 @@
             <h2>Events</h2>
             <p>Hackathon • RoboWars • Web Design Sprint</p>
         </section>
-
+<section id="schedule">
+            <h2>Updated Schedule</h2>
+            <p>Registration opens at 9:00 AM. Inauguration begins at 10:00 AM in the Main Auditorium.</p>
+        </section>
         <section id="contact">
             <h2>Register</h2>
             <p>Email us at <a href="mailto:techfest@abccollege.edu">techfest@abccollege.edu</a></p>
